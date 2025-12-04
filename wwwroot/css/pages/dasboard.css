@@ -1,0 +1,18 @@
+﻿/* DASHBOARD ONLY STYLES */
+
+.dashboard-page .content-section {
+    /* Overrides only for dashboard main card */
+    border-radius: 24px;
+    border-style: solid;
+}
+
+.dashboard-page .stat-card {
+    background: linear-gradient(135deg, #ecfdf5, #f8fafc);
+}
+
+/* Example: dashboard-specific grid */
+.dashboard-page .dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1.2fr;
+    gap: 16px;
+}

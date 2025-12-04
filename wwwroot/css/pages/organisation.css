@@ -1,0 +1,172 @@
+﻿/* ORGANISATION PAGE SPECIFIC STYLES */
+
+.org-page {
+    padding: 18px 20px 22px;
+}
+
+    .org-page .org-header {
+        margin-bottom: 18px;
+        border-bottom: 1px solid var(--border-subtle);
+        display: flex;
+        align-items: flex-end;
+    }
+
+    /* Tab style like screenshot */
+    .org-page .org-tab {
+        padding: 8px 18px;
+        border-radius: 10px 10px 0 0;
+        border: 1px solid var(--border-subtle);
+        border-bottom: none;
+        background: #f9fafb;
+        font-size: var(--font-size-md);
+        font-weight: 500;
+        color: var(--text-default);
+        cursor: default;
+    }
+
+        .org-page .org-tab.active {
+            background: var(--bg-white);
+            color: var(--text-strong);
+        }
+
+    /* Form wrapper */
+    .org-page .org-form {
+        background: var(--bg-white);
+        border-radius: 0 16px 16px 16px;
+        border: 1px solid var(--border-subtle);
+        padding: 18px 20px 22px;
+    }
+
+    /* Grid for rows */
+    .org-page .org-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 14px 18px;
+        margin-bottom: 16px;
+    }
+
+    /* Fields */
+    .org-page .form-field {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+        .org-page .form-field label {
+            font-size: var(--font-size-sm);
+            color: var(--text-strong);
+        }
+
+    .org-page .required {
+        color: var(--error);
+        margin-left: 2px;
+    }
+
+    /* Inputs, selects, textareas */
+    .org-page input[type="text"],
+    .org-page input[type="email"],
+    .org-page select,
+    .org-page textarea {
+        font-family: var(--font-family-base);
+        font-size: var(--font-size-sm);
+        padding: 7px 10px;
+        border-radius: 6px;
+        border: 1px solid var(--border-subtle);
+        outline: none;
+        background: #ffffff;
+        transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .org-page textarea {
+        resize: vertical;
+        min-height: 76px;
+    }
+
+        .org-page input:focus,
+        .org-page select:focus,
+        .org-page textarea:focus {
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 1px rgba(0, 130, 96, 0.25);
+        }
+
+    /* Section title */
+    .org-page .org-section-title {
+        margin: 8px 0 10px;
+        font-size: var(--font-size-sm);
+        color: var(--text-muted);
+        border-bottom: 1px solid var(--border-subtle);
+        padding-bottom: 4px;
+    }
+
+    /* Radios */
+    .org-page .radio-group {
+        display: flex;
+        gap: 14px;
+        margin-top: 4px;
+    }
+
+    .org-page .radio-option {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: var(--font-size-sm);
+        color: var(--text-default);
+    }
+
+        .org-page .radio-option input[type="radio"] {
+            accent-color: var(--color-primary);
+        }
+
+    /* Buttons */
+    .org-page .org-actions {
+        margin-top: 10px;
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+    }
+
+    .org-page .btn {
+        min-width: 96px;
+        height: 34px;
+        font-size: var(--font-size-sm);
+        border-radius: 999px;
+        border: 1px solid transparent;
+        cursor: pointer;
+        padding: 0 18px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform 0.1s ease;
+    }
+
+    .org-page .btn-primary {
+        background: var(--color-primary);
+        color: #ffffff;
+    }
+
+        .org-page .btn-primary:hover {
+            background: var(--color-primary-hover);
+            transform: translateY(-1px);
+        }
+
+    .org-page .btn-outline {
+        background: #ffffff;
+        color: var(--text-default);
+        border-color: var(--border-subtle);
+    }
+
+        .org-page .btn-outline:hover {
+            background: var(--bg-page-soft);
+            transform: translateY(-1px);
+        }
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .org-page {
+        padding: 10px 8px 14px;
+    }
+
+        .org-page .org-form {
+            padding: 14px 12px 18px;
+        }
+}
